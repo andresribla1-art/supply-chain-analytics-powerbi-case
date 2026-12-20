@@ -10,6 +10,17 @@ The data is from a US online shop. It has 9,800 orders from 2015 to 2018, with t
 
 In Power BI I worked with the sales table and a calendar table. I made measures for the year growth and for the top 20 customers, and I used lead time to see how long delivery took. Each page has a year filter, so you can see one year or all the years together.
 
+## Measures I made in Power BI
+
+| Measure | What it answers |
+|---|---|
+| Total sales | How much we sold in the period |
+| Orders | How many orders there were |
+| Year growth | How sales grew against the year before |
+| Top 20 customers | How much of the sales comes from the 20 biggest customers |
+| Average lead time | How many days delivery took on average |
+| Sales by category and segment | Which products and which customers bring the money |
+
 ## Page 1. Financial Performance
 
 ![Financial Performance](docs/financial-performance.png)
